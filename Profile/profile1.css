@@ -42,12 +42,21 @@ header > nav > ul{
 
 }
 
-#my-projects > div > div{
+#my-projects > div > div:nth-child(odd){
     background-color: rgb(233, 197, 78);
     border: 1px solid rgb(228, 65, 65);
     width: 150px;
     height: 150px;
     margin: 10px;
-    background-image: url("887.png");
+    background-image: url(../Images/887.png);
+    background-size: cover;
+}
+#my-projects > div > div:nth-child(even){
+    background-color: rgb(233, 197, 78);
+    border: 1px solid rgb(228, 65, 65);
+    width: 150px;
+    height: 150px;
+    margin: 10px;
+    background-image: url(../Images/Garchomp.webp);
     background-size: cover;
 }
