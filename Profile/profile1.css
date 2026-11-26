@@ -60,3 +60,12 @@ header > nav > ul{
     background-image: url(../Images/Garchomp.webp);
     background-size: cover;
 }
+
+
+.proyect{
+   /* flex-grow: 1;
+   flex-basis: 0;
+   flex-shrink: 1;*/
+   /*grow, shrink and basis*/
+   flex: 1 0 0;
+}
