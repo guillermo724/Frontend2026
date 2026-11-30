@@ -69,3 +69,11 @@ header > nav > ul{
    /*grow, shrink and basis*/
    flex: 1 0 0;
 }
+footer{
+    width: 20px;
+
+}
+footer{
+    background-color: rgb(250, 235, 152);
+    display: flex;
+}
