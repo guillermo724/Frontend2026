@@ -7,7 +7,6 @@ html{
     border:4px solid black;
     border-radius: 50%;
 }
-
 header{
     background-color: rgb(250, 235, 152);
     text-align: center;
@@ -41,7 +40,6 @@ header > nav > ul{
     border: 1px solid rgb(0, 0, 0);
 
 }
-
 #my-projects > div > div:nth-child(odd){
     background-color: rgb(233, 197, 78);
     border: 1px solid rgb(228, 65, 65);
@@ -60,8 +58,6 @@ header > nav > ul{
     background-image: url(../Images/Garchomp.webp);
     background-size: cover;
 }
-
-
 .proyect{
    /* flex-grow: 1;
    flex-basis: 0;
@@ -69,11 +65,17 @@ header > nav > ul{
    /*grow, shrink and basis*/
    flex: 1 0 0;
 }
-footer{
-    width: 20px;
-
+footer> div > a > img{
+    width: 50px;
+    height: 50px;
+}
+footer>div{
+    padding: 100px;
 }
 footer{
+    padding-top: 20px;
     background-color: rgb(250, 235, 152);
     display: flex;
+    justify-content: space-between;
+
 }
