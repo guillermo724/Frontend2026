@@ -1,0 +1,44 @@
+/* 3. Todo el contenido de la página centrado */
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Contenedor grid: 2 columnas (4 productos = 2 x 2) */
+.product-grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* 1. Cada tarjeta usa flexbox para alinear sus elementos */
+.product-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+    background-color: #f2f2f2;
+    border: 1px solid #ccc;
+}
+
+/* 2. Imágenes pequeñas y todas del mismo tamaño */
+.product-card img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain; /* no deforma las imágenes */
+    margin-top: auto;    /* alinea las imágenes abajo */
+}
+body{
+    background-color: rgb(247, 186, 55);
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    grid-template-columns: auto 1fr;
+    grid-template-areas:
+        "header header"
+        "aside main"
+        "footer footer";
+}
